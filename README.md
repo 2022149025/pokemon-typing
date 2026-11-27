@@ -25,6 +25,11 @@ npm run preview    # http://localhost:4173
 
 브라우저(Chrome/Edge)를 `F11` 전체화면으로 사용하세요.
 
+### 온라인 (GitHub Pages)
+
+<https://2022149025.github.io/pokemon-typing/> — `main`에 푸시하면 GitHub Actions(`.github/workflows/deploy.yml`)가 테스트·빌드 후 자동 배포합니다.
+처음 열 때만 인터넷이 필요하고, 랭킹은 접속한 브라우저에 따로 저장됩니다.
+
 ### 랭킹 전광판
 
 홈 화면의 **전광판 열기** 또는 주소 뒤에 `?view=board`를 붙이면 외부 모니터용 랭킹 화면이 열립니다.
